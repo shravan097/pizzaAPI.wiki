@@ -40,5 +40,38 @@ This route can be used to login an user. If logged in succesfully, a **token** w
     "error": "User Invalid!"
 }
 ```
-
+##  /signup
+**Type of Request: POST**
+<br>
+This route can be used to sign up a user.
+<br>
+**Input:**
+``` javascript
+{
+	"email": "jk@test.com", //Type: String, Required
+	"password":"password",  //Type: String, Required
+	"typeOfUser":"Manager",  //Type: String, Required
+	"name": "Jack",          //Type: String, Required
+	"store_affiliated_with":"ABC Pizza Store"  //Type: String, Required
+}
+````
+**Output:**
+``` javascript
+// IF USER DOES NOT EXIST AND EVERYTHING IS VALID
+{
+    "message":"User Created"
+}
+```
+``` javascript
+// IF USER ALREADY EXISTS
+{
+    "message":"User Exists!"
+}
+```
+``` javascript
+// IF NOT VALID, ERROR IS THROWN
+{
+    "error":{ ... }
+}
+```
 
