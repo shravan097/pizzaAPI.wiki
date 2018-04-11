@@ -2,6 +2,7 @@ Welcome to the pizzaAPI wiki! You will find all the API routes documentation her
 ## Table of Contents
 
 - [Users](#user)
+- [Store](#store)
 - [Manager](#manager)
 - [Chef](#chef)
 - [Customer](#customer)
@@ -83,6 +84,34 @@ This route can be used to sign up a user.
     "error":{ ... }
 }
 ```
+
+# Store
+## store/getAllStore
+** Type of Request: GET **
+
+Retrieves all the Store registered by the Manager else Error is thrown.
+
+## store/getChef/:email
+** Type of Request: GET **
+
+Finds Chef by Email and outputs Chef Information along with their recipes.
+
+## store/:name/getAllMenu
+**Type of Request: GET**
+
+Retrieves all the Menu fro the give store_name.
+
+
+## store/makeVisitorOrder
+**Type of Request: POST**
+
+Makes an order for a visitor Customer.
+
+## store/signup/:name
+**Type of Request: POST**
+Customer needs to be logged in.
+Signs up customer to this certain store_name
+
 # Manager
 ## manager/approveCustomer
 **Type of Request: POST**
