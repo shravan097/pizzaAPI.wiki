@@ -87,12 +87,12 @@ This route can be used to sign up a user.
 
 # Store
 ## store/getAllStore
-** Type of Request: GET **
+**Type of Request: GET**
 
 Retrieves all the Store registered by the Manager else Error is thrown.
 
 ## store/getChef/:email
-** Type of Request: GET **
+**Type of Request: GET**
 
 Finds Chef by Email and outputs Chef Information along with their recipes.
 
