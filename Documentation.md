@@ -1,5 +1,14 @@
 Welcome to the pizzaAPI wiki! You will find all the API routes documentation here:
+## Table of Contents
 
+- [Users](#user)
+- [Manager](#manager)
+- [Chef](#chef)
+- [Customer](#customer)
+- [Delivery](#delivery)
+
+
+# Users
 ##  /login
 **Type of Request: POST**
 <br>
@@ -74,4 +83,25 @@ This route can be used to sign up a user.
     "error":{ ... }
 }
 ```
+# Manager
 
+# Chef
+## chef/addRecipe
+Adds Recipe
+Chef must be autheticated with token
+Input: 
+``` javascript
+	"email": "chef1@test.com",
+	"recipe":{
+		"name":"Apple Pizza",
+		"price":18.00,
+		"description":"Pizza topped with tomato sauce, cheese, pineapple, and Canadian bacon or ham. Some versions may include peppers, mushrooms, or bacon"
+	}		
+
+```
+Output: 
+` Adds that recipe to the chef's menu `
+# Customer
+
+
+# Delivery
