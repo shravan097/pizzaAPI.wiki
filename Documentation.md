@@ -84,10 +84,39 @@ This route can be used to sign up a user.
 }
 ```
 # Manager
+## manager/approveCustomer
+**Type of Request: POST**
+
+Approves Customer from Pending ( ie. move from pending to registered)
+
+Input: 
+
+``` javascript
+{
+	"email":"customer1@test.com"
+}
+```
+
+Output:
+``` javascript
+{
+    message:"User successfully moved to Registered Customers!"
+}
+```
+OR
+``` javascript
+{
+    "message": "Database Error",
+    "error": "Customer Email Not on Pending List"
+}
+```
+
 
 # Chef
 ## chef/addRecipe
-Adds Recipe
+**Type of Request: POST**
+
+Adds Recipe.
 Chef must be autheticated with token
 Input: 
 ``` javascript
@@ -102,6 +131,25 @@ Input:
 Output: 
 ` Adds that recipe to the chef's menu `
 # Customer
+## customer/makeOrder
+**Type of Request: POST**
+Add Orders to the store+Customer current orders.
 
+Input:
+``` javascript
+			{
+			"Store":"A 57th St Pizza Store",
+			"name": "Pineapple Pizza",
+			"quantity": 20
+
+		}
+```
+Output:
+``` javascript
+			{
+		    "message": "Created Order!",
+		    "unique_conifmration": 1522797520040
+		}
+```
 
 # Delivery
