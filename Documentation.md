@@ -105,6 +105,24 @@ Retrieves all the Menu fro the give store_name.
 ## store/makeVisitorOrder
 **Type of Request: POST**
 
+Input:
+``` javascript
+{
+	"items":[
+		{
+				"name":"Apple Pizza",
+				"quantity":18	
+		},
+		{
+			"name":"Pineapple Pizza",
+			"quantity": 20
+		}
+	]
+
+	
+}
+```
+
 Makes an order for a visitor Customer.
 
 ## store/signup/:name
@@ -162,16 +180,25 @@ Output:
 # Customer
 ## customer/makeOrder
 **Type of Request: POST**
-Add Orders to the store+Customer current orders.
+Add Orders to the store+Customer current orders. **NOTE: Items is an array.**
 
 Input:
 ``` javascript
-			{
-			"Store":"A 57th St Pizza Store",
-			"name": "Pineapple Pizza",
+{
+	"store_name":"ABC 50th Street Pizza",
+	"items":[
+		{
+				"name":"Apple Pizza",
+				"quantity":18	
+		},
+		{
+			"name":"Pineapple Pizza",
 			"quantity": 20
-
 		}
+	]
+
+	
+}
 ```
 Output:
 ``` javascript
