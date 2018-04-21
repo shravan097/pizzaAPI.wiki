@@ -24,8 +24,7 @@ This route can be used to login an user. If logged in succesfully, a **token** w
 {
 	"email": "test@test.com", //Type: String, Required
 	"password":"test", //Type: String, Required
-	"typeOfUser":"Manager" //Type: String, Required
-	"store_affiliated_with":"ABC 50th Street Pizza"  //Type: String, Required
+	
 }
 ```
 
